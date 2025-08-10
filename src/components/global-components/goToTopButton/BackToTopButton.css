@@ -1,0 +1,50 @@
+#myBtn {
+  position: fixed;
+  bottom: 0px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+  width: 20px;
+  box-shadow: var(--shadow-color);
+  cursor: pointer;
+  padding: 0px;
+  transition: var(--transition);
+}
+
+#myBtn:hover {
+  background-color: var(--color-bg-variant-hover);
+  transition-property: background;
+
+}
+/* 
+
+.scroll-container {
+    position: fixed;
+    bottom: 20px;
+    z-index: 1000;
+} */
+
+/* .scroll-button {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+/* 
+.progress-circle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: rotate(-90deg);
+} */
+/* 
+.progress-background {
+    stroke-linecap: round;
+} */

@@ -1,0 +1,56 @@
+.progressbar-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.progressbar-item {
+  width: 80%;
+}
+
+.progressbar-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+
+.progressbar-label {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.progressbar-count {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.progressbar-line {
+  width: 50%;
+  height: 10px;
+  background: var(--color-white);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progressbar-fill {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 5px 0 0 5px;
+  transition: width 0.5s;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .progressbar-container {
+    max-width: 100%;
+    gap: 1rem;
+  }
+  .progressbar-label,
+  .progressbar-count {
+    font-size: 10px;
+  }
+}

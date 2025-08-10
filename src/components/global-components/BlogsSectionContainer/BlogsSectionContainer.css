@@ -1,0 +1,51 @@
+.blogs-container {
+    width: 70%;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+.blogs-items-container {
+    height: 170vh;
+}
+.fixed-aside {
+    left: 0; /* Aligns it to the right side */
+    width: 380px; /* Set a width for the aside */
+    height: 100vh; /* Full height of the viewport */
+    z-index: 5; /* Ensure it appears above other content */
+    padding: 10px;
+    border-radius: 7px;
+}
+
+@media screen and (max-width: 1200px) { 
+    .fixed-aside {
+        width: 300px;
+    }
+}
+
+@media screen and (max-width: 1000px) { 
+    .blogs-items-container {
+        height: 350vh;
+    }
+}
+
+@media screen and (max-width: 920px) { 
+    .fixed-aside {
+        width: 280px;
+    }
+}
+
+
+@media screen and (max-width: 768px) { 
+    .aside-container {
+        display: none;
+    } 
+    .blogs-container {
+        width: 100%;
+    }
+    .blogs-container {
+        position: sticky;
+    }
+    .blogs-items-container {
+        height: 100%;
+    }
+}

@@ -1,0 +1,144 @@
+button.item-tool, .favorite {
+    border: 1px solid transparent;
+    background-color: var(--color-opacity-black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 21px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+button.item-tool {
+    color: var(--color-bg);
+}
+
+.featured-item-tools > button:hover {
+    background-color: var(--color-opacity-black-hover);
+    color: var(--color-bg);
+    transition-property: background-color, color;
+}
+.amenities {
+    font-size: 12px;
+}
+.TfiRulerAlt2 svg, .price {
+    color: var(--color-primary);
+}
+.TfiRulerAlt2 svg {
+    font-size: 18px;
+}
+.overlay-listing-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    background-image: var(--color-overlay-listing);
+    transition: var(--transition);
+}
+.overlay-listing-container:hover {
+    background-image: none;
+    opacity: 0;
+    transition-property: background-image, opacity;
+}
+.listings-item-contact {
+    background-color: var(--color-light-black);
+    color: var(--color-primary);
+    transition: var(--transition);
+    padding: 7px;
+    font-size: 10px;
+}
+.listings-item-contact:hover {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    transition-property: background-color, color;
+}
+.preview-model {
+    background-color: var(--color-opacity-black);
+}
+.preview-model .content {
+    width: 95%;
+    animation: slide-up 0.5s ease-in-out;
+}
+.labels span {
+    font-size: 11px;
+}
+button.close-icon,
+button.expand-icon {
+    font-size: 17px;
+}
+.image-control-icon {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    height: 40px;
+    width: 40px;
+}
+.preview-model-body {
+    flex-direction: row;
+}
+@keyframes slide-up {
+  0% {
+    transform: translateY(-5rem);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@media screen and (max-width: 900px) {
+    .listings-item-contact {
+        padding: 5px;
+    }
+}
+@media screen and (max-width: 800px) {
+    .amenities, .labels span {
+        font-size: 10px;
+    }
+    .preview-model-body {
+        flex-direction: column;
+    }
+    .preview-model-imag-content {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+@media screen and (max-width: 700px) {
+    .amenities, .labels span {
+        font-size: 9px;
+    }
+    .featured-item-tools > button {
+        font-size: 15px;
+    }
+    button.close-icon,
+    button.expand-icon {
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .labels span {
+        font-size: 11px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .labels span {
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 414px) {
+    .labels span {
+        font-size: 9px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .labels span {
+        font-size: 8px;
+    }
+}

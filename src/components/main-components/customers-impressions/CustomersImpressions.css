@@ -1,0 +1,49 @@
+.impression-item {
+  font-size: 16px;
+  margin-bottom: 0.5rem;
+}
+.impression-item .icon {
+  color: var(--color-primary);
+  margin-right: 0.5rem;
+  font-size: 30px;
+}
+.customers-impressions-container > p {
+  font-size: 15px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.customers-impressions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.customers-impressions-list li {
+  margin-bottom: 0rem;
+  padding: 1.2rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(25, 118, 210, 0.04);
+}
+
+.customers-impressions-list h3 {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+/* Responsive styles */
+@media (max-width: 700px) {
+  .customers-impressions-container > p, 
+  .customers-impressions-list h3 {
+    font-size: 12px;
+  }
+  .customers-impressions-list li {
+    padding: 0.8rem 0.5rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .impression-item .icon {
+  font-size: 25px;
+}
+}

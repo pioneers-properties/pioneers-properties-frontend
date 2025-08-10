@@ -1,0 +1,30 @@
+.description__container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.description__container p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  text-align: start;
+  padding: 10px;
+}
+.customers-impressions-list p, 
+.address-container p {
+  font-size: 12px;
+  margin: 0;
+} 
+/* Responsive styles */
+
+@media (max-width: 600px) {
+  .top-section {
+    min-height: 180px;
+  }
+  .branch-container h2 {
+    font-size: 1.3rem;
+  }
+  .description__container p {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,96 @@
+main {
+  height: 550px;
+}
+.main__container {
+  width: 100%;
+  height: 400px; 
+  position: relative;
+  top: 0px;
+}
+article.introduction {
+  color: var(--color-white);
+  margin-bottom: 34px;
+}
+.intro {
+  position: relative;
+}
+.overlay {
+  position: absolute;
+  height: 100%;
+  top: 0px;
+  width: 100%;
+  z-index: 0;
+  background: var(--color-overlay);
+}
+.cta {
+  position: absolute;
+  width: 100%;
+  z-index: 2;
+  animation: fadeIn 1s ease-in;
+}
+.cta a {
+  font-weight: 500;
+  box-shadow: 0 10px 20px var(--shadow-color), 0 6px 6px var(--shadow-color);
+}
+
+.cta a:focus {
+  outline:none;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.main-title {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-280%);
+    z-index: 2;
+    font-size: 18px;
+    font-weight: bolder;
+    color: var(--color-white);
+    text-transform: uppercase;
+    font-style: oblique;
+    text-align: center;
+    padding: 0 5px;
+}
+.main__card {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: slide-up 0.5s ease;
+}
+  @keyframes slide-up {
+    0% {
+      transform: translateY(-5rem);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+
+
+  .main-image {
+    position: absolute;
+    height: 100%;
+    top: 0px;
+    width: 100%;
+  }
+/* Responsive Styles */
+@media (max-width: 920px) {
+  main {
+    height: 300px;
+  }
+}
+@media (max-width: 540px) {
+  main {
+    height: 200px;
+  }
+  .main-title {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,37 @@
+.top-section {
+  position: relative;
+  width: 100%;
+  height: 463px;
+}
+
+.branch-container {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.branch-container h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.overlay-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--color-overlay);
+    z-index: 2;
+}
+.img-container {
+  position: absolute;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}

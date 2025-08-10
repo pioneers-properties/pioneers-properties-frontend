@@ -1,0 +1,31 @@
+.carousel .control-dots {
+    bottom: -5px;
+}
+  .carousel .carousel-status {
+    display: none;
+  }
+  .carousel .control-next.control-arrow:before {
+  border-left: 8px solid var(--color-primary);
+  }
+  
+  .carousel .control-prev.control-arrow:before {
+  border-right: 8px solid var(--color-primary);
+  }
+  
+  .carousel .control-dots .dot {
+  background: var(--color-primary);
+  }
+  
+  .carousel.carousel-slider .control-arrow:hover {
+  background: none;
+  }
+  .carousel.carousel-slider, .carousel-root {
+  height: 100%;
+  }
+  .carousel .slider-wrapper.axis-horizontal .slider {
+  justify-content: left;
+  }
+  
+.slick-prev:before, .slick-next:before {
+    color: var(--color-primary);
+}

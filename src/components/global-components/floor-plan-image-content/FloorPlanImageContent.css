@@ -1,0 +1,12 @@
+.floor-plan-image-content.floor-plan-image-unactive {
+    height: 0;
+    visibility: hidden;
+    opacity: 0;
+    transition-property: height;
+}
+.floor-plan-image-content.floor-plan-image-active {
+    height: 100%;
+    visibility: visible;
+    opacity: 1;
+    transition: var(--transition);
+}

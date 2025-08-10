@@ -1,0 +1,133 @@
+.projects-number, 
+.items-states {
+  font-size: 9px;
+  font-weight: 700;
+}
+.section__item {
+    padding: 22px;
+    border-radius: 7px;
+    border: 1px solid var(--border-hover-color);
+    background-size: contain;
+    transition: var(--transition);
+}
+.count-content {
+  width: 20%;
+}
+.item-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section__item:hover {
+  border: 1px solid;
+  box-shadow: rgb(204, 230, 255) 0px 2px 8px;
+  transition-property: border;
+ }
+ .section__item-image {
+  border-radius: 7px;
+  overflow: hidden;
+}
+.section__item-details h6 {
+  font-size: 13px;
+  color: var(--color-primary);
+}
+.found, .category {
+  font-size: 9px;
+}
+.details {
+  margin-top: 14px;
+  transition-property: height;
+  height: 0;
+}
+.details_Active {
+  transition: 0.5s all ease-in-out;
+  height: max-content;
+}
+.items {
+  border: 1px solid var(--color-primary-variant);
+  background: transparent;
+  color: var(--color-primary);
+}
+.active-items {
+  background: var(--color-primary);
+  color: var(--color-bg);
+  transition: 0.5s all ease-in-out;
+}
+.section__item-icon {
+  cursor: pointer;
+  font-size: 20px;
+  width: 3rem;
+}
+.blogs-side-container {
+  width: 30%;
+}
+.filtering-container {
+  /* Use the new animation name */
+  animation: moveFromTop 0.9s ease-in-out;
+}
+
+/* New keyframes for the top-to-bottom effect */
+@keyframes moveFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-20px); /* Starts 20px above its final position */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* Ends at its original position */
+  }
+}
+/* ===================MEDIA QUERIES (MEDIUM DEVICES) =============================*/
+@media screen and (max-width: 1280px) {
+.section__item {
+  padding: 17px;
+}
+}
+@media screen and (max-width: 1024px) {
+.section__container {
+  grid-template-columns: lfr lfr;
+  gap: 1.2rem;
+}
+}
+/* ===================MEDIA QUERIES (SMALL DEVICES) =============================*/
+@media screen and (max-width: 768px) {
+.search__widget {
+  margin-bottom: 20px;
+}
+.search__widget input {
+  font-size: 0.8rem;
+  width: 170px;
+}
+iframe.item-iframe {
+  height: 250px;
+}
+}
+@media screen and (max-width: 600px) {
+.section__container {
+  grid-template-columns: lfr;
+  gap: 1rem;
+}
+.section__item {
+  padding: 10px;
+}
+iframe.item-iframe {
+  height: auto;
+}
+}
+  @media screen and (max-width: 280px){
+.section__item-details p {
+    margin-top: -24px;
+    margin-bottom: 35px;
+}
+.section__item-details h6 {
+  font-size: 12px;
+}
+.section__item-image {
+  width: 15rem;
+  margin-left: -2px;
+}
+.section__item {
+  padding: 10px;
+  width: 90vw;
+}
+  }

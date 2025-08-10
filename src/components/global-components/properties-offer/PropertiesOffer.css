@@ -1,0 +1,46 @@
+.properties-show-container {
+    position: fixed;
+    top: 0%;
+    background: #000a24e5;
+    z-index: 300;
+    height: 100%;
+    animation: fadeIn 1s ease-in-out;
+}
+.properties-show {
+    animation: fadeIn 1s ease-in-out;
+}
+.item-atach {
+    font-size: 11px;
+}
+.close-button {
+    background: linear-gradient(to bottom, var(--color-primary), #FFFFFF);
+    border: 1px solid var(--color-primary);
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    cursor: pointer;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-down {
+    0% {
+        transform: translateY(5rem);
+      }
+      100% {
+        transform: translateY(0);
+      }
+    }
+@media screen and (max-width: 768px) {
+.properties-show {
+    width: 80%;
+}
+}
+@media screen and (max-width: 400px) {
+    .item-atach {
+        font-size: 10px;
+    }
+}

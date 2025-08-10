@@ -1,0 +1,94 @@
+.explore-button {
+    background-image: var(--image-bg);
+}
+
+.explore-button:hover {
+    background-image: var(--image--hover-bg);
+}
+.services-contents {
+    flex-direction: row;
+    align-items: start;
+}
+.popup-image img, 
+.service-image {
+    width: 320px;
+    height: auto;
+    border-radius: 10px;
+}
+.services-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-button {
+    background-color: transparent;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    margin: 0 1rem;
+}
+
+.dots-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 5px;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.popup-top-content {
+    font-size: 10px;
+}
+.popup-top-content .resale, 
+.popup-top-content .rental {
+    margin-top: -28px;
+}
+
+.popup-top-content .airBnb, 
+.popup-top-content .other {
+    margin-top: 158px;
+}
+
+@media screen and (max-width: 920px) {
+    .popup-image img, 
+    .service-image {
+        width: 300px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .popup-image img, 
+    .service-image {
+        width: 250px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .popup-image img, 
+    .service-image {
+        width: 220px;
+    }
+}
+
+
+@media screen and (max-width: 540px) {
+    .services-contents {
+        flex-direction: column;
+        align-items: center;
+    }
+    .services-slider {
+        margin-top: 1rem;
+    }
+    .popup-image img, 
+    .service-image {
+        width: 300px;
+    }
+}

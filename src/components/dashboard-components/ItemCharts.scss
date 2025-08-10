@@ -1,0 +1,14 @@
+.item-statistics {
+    .itemsCharts {
+        flex-direction: row;
+    }
+}
+
+@media screen and (max-width: 900px)
+{
+    .item-statistics {
+        .itemsCharts {
+            flex-direction: column;
+        }
+    }
+}

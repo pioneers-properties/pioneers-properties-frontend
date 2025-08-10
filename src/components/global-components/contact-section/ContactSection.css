@@ -1,0 +1,7 @@
+.contact-path {
+    background-color: var(--color-bg);
+}
+
+.contact-path:hover {
+    background-color: var(--color-bg-hover);
+}

@@ -1,0 +1,24 @@
+.section__item__description {
+    background-color: var(--color-bg-variant-hover);
+    color: var(--color-text);
+    font-size: 10px;
+}
+.comment-section {
+    width: 80%;
+}
+.comment-content {
+    border: 1px solid var(--color-primary);
+    padding: 10px;
+    margin-top: 12px;
+}
+.reply-content {
+    border-top: 1px solid var(--color-primary);
+    padding: 10px;
+}
+.contentItem-reply {
+    width: max-content;
+}
+.copy-code {
+    top: 10px;
+    right: 0;
+}

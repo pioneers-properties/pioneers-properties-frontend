@@ -1,0 +1,16 @@
+footer {
+  text-align: center;
+  border: 1px solid var(--color-primary-variant);
+  overflow: hidden;
+}
+.footer__copyright {
+  margin-top: 4px;
+}
+.global-Link, .footer__copyright {
+    font-size: 13px;
+}
+@media screen and (max-width: 360px) {
+.global-Link, .footer__copyright {
+    font-size: 10px;
+}
+}

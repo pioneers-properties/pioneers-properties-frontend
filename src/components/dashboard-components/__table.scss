@@ -1,0 +1,74 @@
+.table-container {
+  margin: 20px;
+  .table {
+    width: 100%;
+    overflow-x: auto;
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+
+      th,
+      td {
+        vertical-align: top;
+        text-align: center;
+        border: 1px solid; // Add borders for better readability
+        word-wrap: break-word; // Ensure long text wraps
+
+        & div.question-box, & div.answer-box {
+          background: var(--color-bg-variant-hover);
+          margin: 2px;
+          text-align: center;
+        }
+
+        &.icons {
+          > span {
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+          }
+        }
+        img {
+          max-width: 100%;
+          height: auto;
+        }
+      }
+
+      tr {
+        border-bottom: 1px solid;
+      }
+      tbody {
+        tr td:hover {
+          background-color: var(--hover-color);
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .table-container {
+    .table {
+      display: block;
+      thead {
+        display: none;
+      }
+      tr {
+        display: block;
+        margin-bottom: 10px;
+        td {
+          padding: 5px;
+          font-size: 9px;
+          border: 1px solid #ccc;
+          &::before {
+            content: attr(data-label);
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-right: 10px;
+            color: #555;
+          }
+        }
+      }
+    }
+  }
+}
